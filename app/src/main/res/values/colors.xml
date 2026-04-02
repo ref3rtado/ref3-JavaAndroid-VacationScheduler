@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="segment_static_color">#C5B0E47F</color>
+    <color name="segment_border">#25121212</color>
+    <color name="save_button">#4FC3F7</color>
+    <color name="cancel_button">#D32F2F</color>
+    <color name="subtitle">@android:color/system_accent1_200</color>
+</resources>

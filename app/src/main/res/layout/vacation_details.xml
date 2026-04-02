@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/vacation_details"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TITLE/SUB-TITLE-->
+    <TextView
+        android:id="@+id/vd_app_title"
+        android:layout_height="50dp"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="@string/app_title"
+        android:textSize="22sp"
+        android:background="#263862"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="9dp"
+        android:textAlignment="viewStart"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        />
+
+    <TextView
+        android:id="@+id/vd_vacation_title"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@android:color/system_accent1_200"
+        android:paddingVertical="10dp"
+        android:text="Hawaii Trip"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/btnEditVacation"
+        app:layout_constraintStart_toEndOf="@id/btnDeleteVacation"
+        app:layout_constraintTop_toBottomOf="@id/vd_app_title"
+
+        />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnDeleteVacation"
+        android:layout_width="70dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_small_delete_btn"
+        android:text="@string/dropmenu_delete"
+        android:textStyle="bold"
+        android:scaleType="center"
+        app:layout_constraintTop_toBottomOf="@id/vd_app_title"
+        app:layout_constraintBottom_toBottomOf="@id/vd_vacation_title"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+    <ImageButton
+        android:id="@+id/btnEditVacation"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/speakable_edit_vacation"
+        android:scaleType="center"
+        android:src="@drawable/baseline_edit_24"
+        app:layout_constraintTop_toBottomOf="@id/vd_app_title"
+        app:layout_constraintBottom_toBottomOf="@id/vd_vacation_title"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- VACATION DETAILS -->
+
+    <LinearLayout
+        android:id="@+id/vd_detail_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/vd_vacation_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_segment_static"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/start_date"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/vd_start_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="02/15/2026" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@drawable/bg_segment_static">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/end_date"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/vd_end_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="02/22/2026" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:background="@drawable/bg_segment_static">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/accommodation"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAccommodation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hotel ABC" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- EXCURSIONS -->
+
+    <TextView
+        android:id="@+id/vd_excursions_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@android:color/system_accent1_200"
+        android:text="Excursions"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:paddingVertical="10dp"
+        app:layout_constraintTop_toBottomOf="@id/vd_detail_container"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvExcursions"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"
+        app:layout_constraintTop_toBottomOf="@id/vd_excursions_subtitle"
+        app:layout_constraintBottom_toTopOf="@id/btnAddExcursion"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnAddExcursion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="50dp"
+        android:backgroundTint="#263861"
+        android:text="@string/add_excursion_button"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

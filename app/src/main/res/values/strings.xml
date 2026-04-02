@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">D308v2</string>
+    <string name="app_title">Vacation Scheduler</string>
+    <string name="main_subtitle"><u>Planned Vacations</u></string>
+    <string name="add_vacation_button">Add Vacation</string>
+    <string name="add_vacation_subtitle"><u>Add Vacation</u></string>
+    <string name="edit_vacation_subtitle"><u>Edit Vacation</u></string>
+    <string name="add_excursion_button">Add Excursion</string>
+    <string name="add_excursion_subtitle"><u>Add Excursion</u></string>
+    <string name="edit_excursion_subtitle"><u>Edit Excursion</u></string>
+    <string name="speakable_vacation_options">Vacation options</string>
+    <string name="speakable_delete_vacation">Delete vacation</string>
+    <string name="speakable_edit_vacation">Edit vacation</string>
+    <string name="speakable_edit_excursion">Edit excursion</string>
+    <string name="dropmenu_view">View Details</string>
+    <string name="dropmenu_delete">Delete</string>
+    <string name="dropmenu_share">Share</string>
+    <string name="dropmenu_edit">Edit</string>
+    <string name="end_date">"End Date: "</string>
+    <string name="start_date">"Start Date: "</string>
+    <string name="accommodation">"Accommodation: "</string>
+    <string name="title">Title:</string>
+    <string name="date">Date:</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="mm_dd_yyyy">MM/DD/YYYY</string>
+    <string name="excursion_date_error">Excursion date must be during the vacation</string>
+</resources>
